@@ -22,4 +22,10 @@ cd $TREES
 git clone https://github.com/visionmedia/expresso.git --recursive
 cd expresso
 make install
+
+# see: https://github.com/jshint/jshint
+cd $TREES
+git clone https://github.com/jshint/jshint.git
+cd jshint/
+expresso tests/*.js
 ```
