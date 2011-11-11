@@ -35,6 +35,7 @@ Optional: If you want to run jshint from the commandline, the v8 console `d8` ma
 # see: http://code.google.com/p/v8/wiki/UsingGit
 cd $TREES
 git clone git://github.com/v8/v8.git v8
+cd v8
 scons arch=x64 console=readline d8
 mv d8 ~/mynix/bin
 ```
