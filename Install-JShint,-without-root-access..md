@@ -37,5 +37,20 @@ cd $TREES
 git clone git://github.com/v8/v8.git v8
 cd v8
 scons arch=x64 console=readline d8
-mv d8 ~/mynix/bin
+mv d8 $PREFIX/bin
+```
+
+Alternatively, you can use the spidermonkey shell, also known as `smjs`.
+```
+# see: https://developer.mozilla.org/en/Introduction_to_the_JavaScript_shell
+wget http://ftp.gnu.org/gnu/autoconf/autoconf-2.13.tar.gz                                                                                               
+tar -xvzf autoconf-2.13.tar.gz                                                                                                                          
+cd autoconf-2.13/                                                                                                                                       
+./configure --prefix=$PREFIX --program-suffix=2.13 && make && make install
+
+hg clone http://hg.mozilla.org/mozilla-central/
+cd js/src
+autoconf-2.13 -m $PREFIX/share/autoconf
+./configure --prefix=$PREFIX
+make
 ```
