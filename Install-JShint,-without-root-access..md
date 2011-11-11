@@ -8,14 +8,14 @@ We'll use `~/mynix` as the installation base. The result will look like a small 
 
 The short and sweet version: (you should be able to copy-paste this to a terminal)
 ```
-export MYNIX=~/mynix TREES=~/trees PREFIX=$MYNIX PATH=$PATH:$PREFIX/bin
-mkdir -p $MYNIX $TREES
+export TREES=~/trees PREFIX=~/mynix PATH=$PATH:~/mynix/bin
+mkdir -p $TREES $PREFIX
 
 # see: http://nodejs.org/
 cd $TREES
 git clone https://github.com/joyent/node.git
 cd node
-./configure --prefix=$MYNIX && make && make install
+./configure --prefix=$PREFIX && make && make install
 
 # see: http://visionmedia.github.com/expresso/
 cd $TREES
@@ -28,4 +28,12 @@ cd $TREES
 git clone https://github.com/jshint/jshint.git
 cd jshint/
 expresso tests/*.js
+```
+
+Optional: If you want to run jshint from the commandline, the v8 console `d8` may be the easiest way.
+```
+# see: http://code.google.com/p/v8/wiki/UsingGit
+cd $TREES
+git clone git://github.com/v8/v8.git v8
+scons arch=x64 console=readline d8
 ```
