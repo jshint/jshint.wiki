@@ -4,7 +4,7 @@
 
 JSHint currently uses the original JSLint parser written by Douglas Crockford. The actual implementation is not very maintainable and, while working on making JSHint more flexible, I found out that top-down parsers are not great for static analysis tools (it might be this particular implementation, though).
 
-I am looking for another JavaScript parser to use instead of JSLint's parser. The choices are Narcissus, Traceur or parse-js.
+I am looking for another JavaScript parser to use instead of JSLint's parser. The choices are Narcissus, Traceur, esprima or parse-js.
 
 ### Options
 
