@@ -138,7 +138,7 @@ so you can use any language extension such as [Facebook React](http://facebook.g
 Additionally, you can ignore a single line with a trailing comment:
 
 ```javascript
-ignoreThis(); // joshing ignore:line
+ignoreThis(); // jshint ignore:line
 ```
 
 ### Options
