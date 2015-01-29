@@ -242,7 +242,7 @@ for (var prop in y) {
 /*jshint +W089 */
 ```
 
-[This page](/docs/options/) contains a list of all options supported by JSHint.
+[This page](http://jshint.com/docs/options/) contains a list of all options supported by JSHint.
 
 #### Switch statements
 
