@@ -1,1 +1,1 @@
-Welcome to the jshint wiki!
+JSHint's documentation is maintained in a dedicated repository (https://github.com/jshint/jshint.github.io) and published online at http://jshint.com.
